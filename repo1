@@ -1,0 +1,8 @@
+main
+Remote branch:
+  main tracked
+Local branches configured for 'git pull':
+  main merges with remote main
+  werv merges with remote main
+Local ref configured for 'git push':
+  main pushed to main (local out of date)
